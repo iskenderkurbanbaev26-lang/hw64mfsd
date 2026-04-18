@@ -1,0 +1,33 @@
+{
+  "user": [
+    {
+      "name": "Jonson",
+      "surname": "Novod",
+      "email": "Novod@sac.com",
+      "password": "heloE123",
+      "id": "072b"
+    },
+    {
+      "id": "ca46",
+      "name": "Iskender",
+      "surname": "Курбанбаев",
+      "email": "iskenderkurbanbaev26@gmail.com",
+      "password": "fdvewv23"
+    },
+    {
+      "id": "7a77",
+      "name": "Iskender",
+      "surname": "Курбанбаев",
+      "email": "iskenderkurbanbaev26@gmail.com",
+      "password": "fdvewv23"
+    },
+    {
+      "id": "5312",
+      "name": "Искендер",
+      "surname": "Курбанбаев",
+      "email": "iskenderkurbanbaev26@gmail.com",
+      "password": "fdve45wv"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
